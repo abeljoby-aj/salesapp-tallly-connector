@@ -1,0 +1,5 @@
+# Generated releases
+releases/
+*.zip
+*.exe
+*.msi
